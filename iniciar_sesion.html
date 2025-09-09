@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Iniciar Sesión</title>
+    <link rel="stylesheet" href="sesion.css">
+  </head>
+  <body>
+    <div class="contenedor-login">
+      <h2>Iniciar Sesión</h2>
+      <form action="consultar.php" method="post">
+        <label for="correo">Correo electrónico</label>
+        <input required type="email" id="correo" name="correo" required>
+        <label for="contrasena">Contraseña</label>
+        <input required type="password" id="contrasena" name="contrasena" required>
+        <button type="submit">Enviar</button>
+        <a href="paginacecytem.php" class="btn">Pagina Principal</a>
+      </form>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #93F9B9, #1D976C);
+    padding-top: 80px;
+    color: #1a1a1a;
+}
+.navbar {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1050;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.nav-logo {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: auto; 
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding-left: 0;
+}
+
+.nav-list li {
+    display: inline;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-list a:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: scale(1.1);
+}
+.divicion1,
+.divicion2,
+.divicion3,
+.divicion4 {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    margin: 30px auto;
+    padding: 30px;
+    width: 90%;
+    max-width: 1000px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.informacion1,
+.informacion2,
+.informacion3,
+.informacion11,
+.informacion22,
+.informacion33,
+.informacion111,
+.informacion222,
+.informacion333,
+.informacion1111,
+.informacion2222,
+.informacion3333 {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    color: #1a1a1a;
+}
+a {
+    text-decoration: none;
+    color: #083b2c;
+}

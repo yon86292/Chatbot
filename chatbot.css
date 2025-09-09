@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #93F9B9, #1D976C);
+  color: white;
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 10px 0;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: auto;
+}
+
+.nav-logo {
+  height: 50px;
+  width: 50px;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 80px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+.contenido {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  color: white;
+}
+
+.contenido h1 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.chat {
+  width: 100%;
+  height: 400px;
+  background: #1e293b;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+article {
+  flex: 1;
+  padding: 10px;
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.guia {
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  padding: 10px;
+  max-height: 150px;
+  font-size: 14px;
+}
+
+footer {
+  padding: 10px;
+  background: transparent;
+}
+
+form.input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #334155;
+  border-radius: 999px;
+  padding: 8px 12px;
+}
+
+input {
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  font-size: 14px;
+  flex: 1;
+}
+
+input::placeholder {
+  color: #cbd5e1;
+}
+
+button {
+  background-color: #475569;
+  border: none;
+  border-radius: 50%;
+  padding: 8px;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #64748b;
+}
+
+svg {
+  width: 16px;
+  height: 16px;
+  stroke: white;
+  stroke-width: 2;
+  fill: none;
+}

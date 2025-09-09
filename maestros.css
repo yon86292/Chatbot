@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #93F9B9, #1D976C);
+    color: #083b2c;
+    padding-top: 80px; 
+}
+.navbar {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px 0;
+    position: fixed; 
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; 
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-logo {
+    height: 50px;
+    width: 50px;
+    margin-right: auto; 
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 45px;
+    padding: 0;
+    margin: 0;
+}
+.nav-list a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-list a:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: scale(1.05);
+}
+.contenido {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.95);
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.contenido h1 {
+    text-align: center;
+    color: #0a422f;
+    margin-bottom: 40px;
+}
+.maestro {
+    background-color: #e3fcef;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-left: 6px solid #1D976C;
+    border-radius: 10px;
+}
+
+.maestro h2 {
+    margin: 0 0 5px 0;
+    color: #17634e;
+}
+
+.maestro p {
+    margin: 0;
+    font-size: 16px;
+}

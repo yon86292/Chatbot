@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #d9f3e4, #b7e4c7);
+    color: #2f3e46;
+}
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #f0fdf4;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #52796f;
+}
+.menu {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.btn {
+    text-decoration: none;
+    background-color: #81b29a;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+.btn:hover {
+    background-color: #52796f;
+}
+.tabla-wrapper {
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(128, 128, 128, 0.1);
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #cce3d4;
+}
+th {
+    background-color: #81b29a;
+    color: white;
+}
+tr:hover {
+    background-color: #f1fdf7;
+}
+.edite{
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: white;
+}
+.delet{
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: white;
+}
+.edit {
+    background-color: white;
+    border-radius: 10px;
+}
+
+.edit:hover {
+    background-color: #3d7d55;
+}
+
+.delete {
+    background-color:white;
+    border-radius: 20px;
+    border: 1px;
+}
+
+.delete:hover {
+    background-color: #b6493e;
+}
+.error {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff0f0;
+    color: #d32f2f;
+    border-radius: 10px;
+    margin: 20px;
+    font-size: 1.1em;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}

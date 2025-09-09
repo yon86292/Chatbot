@@ -1,0 +1,70 @@
+a{
+  text-decoration: none;
+  color: white;
+  border-top: 10px;
+
+}
+.btn {
+    text-decoration: none;
+    background-color: #81b29a;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+.btn:hover {
+    background-color: #52796f;
+}
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #93F9B9, #1D976C);
+    color: #083b2c;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contenedor-login {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    text-align: center;
+}
+.contenedor-login h2 {
+    margin-bottom: 20px;
+    color: #1D976C;
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+label {
+    margin: 10px 0 5px;
+    text-align: left;
+}
+input[type="email"],
+input[type="password"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #1D976C;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border-bottom: 10px;
+}
+button:hover {
+    background-color: #15915a;
+}

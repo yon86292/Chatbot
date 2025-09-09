@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(to right, #98f2c8, #1ab188);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.mensaje {
+  background-color: #f0fef7;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+  text-align: center;
+}
+.exito {
+  color: #0c7c59;
+  font-weight: bold;
+  font-size: 18px;
+}
+.error {
+  color: #c0392b;
+  font-weight: bold;
+  font-size: 18px;
+}
